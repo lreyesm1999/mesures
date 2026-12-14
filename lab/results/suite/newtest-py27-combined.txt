@@ -1,0 +1,227 @@
+/src/mesures/medidas.py:286: UserWarning: Duplicate name: 'medidas_None_202209_2_20261214.0'
+  zipped_file.write(file_path, arcname=os.path.basename(file_path))
+to_csv_compat
+  ✓ it preserves selected columns, encoded headers, decimals and CRLF in bzip2
+  ✓ it preserves LF, index and an empty uncompressed frame
+
+A P5D
+  ✓ it is instance of P5D Class
+  ✓ it has its class methods
+  ✓ it gets expected content
+  ✓ it uses version control for ZIP
+
+An F5D
+  ✓ it is instance of F5D Class
+  ✓ it has its class methods
+  ✓ it gets expected content
+  ✓ it gets expected content when uses ZIP compression
+  ✓ it with CNMC format has its class methods
+  ✓ it with CNMC format gets expected content
+  ✓ it uses version control
+  ✓ it uses version control in ZIP
+
+An F1
+  ✓ it is instance of F1 Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+  ✓ it allows decimals if specified
+  ✓ it truncates decimals if not allow_decimals parameter is specified
+  ✓ it uses version control for ZIP
+
+An F1QH
+  ✓ it is instance of F1QH Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+  ✓ it Uses version control for ZIP
+
+An AGRECL
+  ✓ it with compression=False must be a raw file
+
+An ALMACENACAU
+  ✓ it with compression=False must be a raw file
+  ✓ it uses version control
+
+An AUTOCONSUMO
+  ✓ it with compression=False must be a raw file
+  ✓ it uses version control
+  ✓ it gets antiabocament value when is reported
+  ✓ it uses '1' in antiabocament when value is not reported
+
+An CUPSCAU
+  ✓ it with compression=False must be a raw file
+  ✓ it uses version control
+
+An CILCAU
+  ✓ it with compression=False must be a raw file
+  ✓ it uses version control
+
+A P1
+  ✓ it is instance of P1 Class
+  ✓ it is a zip file
+  ✓ it gets expected content
+  ✓ it with bz2 activated, must be a daily bz2 file in a zip
+  ✓ it Uses version control for ZIP
+
+A P1D
+  ✓ it is instance of P1D Class
+  ✓ it should have bz2 as a default compression
+  ✓ it Uses version control for ZIP
+
+A P2D
+  ✓ it is instance of P2D Class
+  ✓ it should have bz2 as a default compression
+  ✓ it Uses version control for ZIP
+
+An A5D
+  ✓ it bz2 as a default compression
+  ✓ it a raw file
+
+A B5D
+  ✓ it bz2 as a default compression
+  ✓ it a raw file
+
+An F3
+  ✓ it is instance of F3 Class
+  ✓ it a zip of raw Files
+  ✓ it has its class methods
+
+A CUMPELECTRO
+  ✓ it is instance of Cumpelectro Class
+  ✓ it is a BZ2 file
+  ✓ it is a raw file if no compression is used
+  ✓ it has its class methods
+
+A CUPSELECTRO
+  ✓ it is instance of CUPSELECTRO Class
+  ✓ it is a BZ2 file
+  ✓ it is a raw file if no compression is used
+  ✓ it has its class methods
+
+A POTELECTRO
+  ✓ it is instance of POTELECTRO Class
+  ✓ it is a BZ2 file
+  ✓ it is a raw file if no compression is used
+  ✓ it has its class methods
+
+A ENELECTROAUT
+  ✓ it is instance of ENELECTROAUT Class
+  ✓ it is a BZ2 file
+  ✓ it is a raw file if no compression is used
+  ✓ it has its class methods
+
+A MEDIDAS
+  ✓ it is instance of MEDIDAS Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it can be exported by UPR
+  ✓ it can be exported by CIL (0.0898 seconds)
+  ✓ it keeps the rows and order of each file when exported by CIL or UPR (0.0752 seconds)
+
+A CUPSDAT
+  ✓ it is instance of CUPSDAT Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it has new field indicador_envio_medida if it is specified in function call
+  ✓ it has its expected content when indicador_envio_medida is included
+
+A CUPS45
+  ✓ it is instance of CUPS45 Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+
+A MCIL345
+  ✓ it is instance of MCIL345 Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it Uses version control for ZIP
+
+A MCIL345QH
+  ✓ it is instance of MCIL345QH Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it Uses version control for ZIP
+
+A MCIL345GN
+  ✓ it is instance of MCIL345GN Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it Uses version control for ZIP
+
+A MCIL345GNQH
+  ✓ it is instance of MCIL345GN Class
+  ✓ it has its class methods
+  ✓ it has its expected content
+  ✓ it Uses version control for ZIP
+
+A CILDAT
+  ✓ it is instance of CILDAT Class
+  ✓ it has its class methods
+  ✓ it gets expected content
+
+A REOBJEAGRECL
+  ✓ it is instance of REOBJEAGRECL Class
+  ✓ it gets expected content
+
+A REOBJEINCL
+  ✓ it is instance of REOBJEINCL Class
+  ✓ it gets expected content
+
+A REOBJE2
+  ✓ it is instance of REOBJE2 Class
+  ✓ it gets expected content
+
+A REOBJECIL
+  ✓ it is instance of REOBJECIL Class
+  ✓ it gets expected content
+
+An OBAGRECL
+  ✓ it is instance of OBAGRECL Class
+  ✓ it gets expected content
+
+An OBCIL
+  ✓ it is instance of OBAGRECL Class
+  ✓ it gets expected content
+
+An OBCUPS
+  ✓ it is instance of OBCUPS Class
+  ✓ it gets expected content
+
+A REOBAGRECL
+  ✓ it is instance of REOBAGRECL Class
+  ✓ it gets expected content
+
+A REOBCUPS
+  ✓ it is instance of REOBCUPS Class
+  ✓ it gets expected content
+
+A REOBCIL
+  ✓ it is instance of REOBCIL Class
+  ✓ it gets expected content
+
+An PMEST
+  ✓ it is instance of PMEST Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+
+An PMESTQH
+  ✓ it is instance of PMESTQH Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+
+An P1REG
+  ✓ it is instance of P1REG Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+
+An P1REGQH
+  ✓ it is instance of P1REGQH Class
+  ✓ it is a zip of raw files
+  ✓ it has its class methods
+  ✓ it gets expected content
+
+140 examples ran in 1.5256 seconds

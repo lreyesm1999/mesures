@@ -1,0 +1,7 @@
+FROM ubuntu:22.04
+RUN apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq git ca-certificates python2 python2-dev python-pip build-essential >/dev/null
+RUN python2 -m pip install -q "virtualenv==20.15.1" && python2 -m virtualenv -q --no-download /opt/py27
+ENV PATH=/opt/py27/bin:$PATH
+COPY requirements.txt requirements-dev.txt /req/
+RUN python -m pip install -q --upgrade "pip==20.3.4" "setuptools==44.1.1" "wheel==0.37.1" && python -m pip install -q -r /req/requirements-dev.txt -r /req/requirements.txt && python -m pip check
+WORKDIR /lab

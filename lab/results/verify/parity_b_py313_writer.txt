@@ -1,0 +1,62 @@
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+/usr/local/lib/python3.13/zipfile/__init__.py:1686: UserWarning: Duplicate name: 'medidas_1234_202501_2_20250301.0.bz2'
+  return self._open_to_write(zinfo, force_zip64=force_zip64)
+str cil medidas_cnmc 30 e4e4432248482432d41d65801516d0219cb48700f66b8d20fd0c53c2369b28ee
+str cil medidas_ree 30 1f564d58344355224bd7da0358534c25a05d2854a90c4a8f22c317e4496660ee
+str upr medidas_cnmc 30 e49bf2b4689113dd09a2304f6500cec5bd204c2dc57ad31ebe57a623f6848788
+str upr medidas_ree 30 8cee8ccfaee1802d654361d5fbb523ebf0bba9e9544bc0d299780fda3e3830f1
