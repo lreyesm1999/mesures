@@ -163,8 +163,9 @@ pares. Si no coincide, el script se detiene. Las salidas de esta revisión está
 
 ## Estado
 
-Cada rama se propone a GISCE como un PR independiente (B es gisce/mesures#112), con su propia prueba
-de regresión, script de reproducción y cifras. Se pueden revisar y fusionar en cualquier orden;
+Cada rama se propone a GISCE como un PR independiente, con su propia prueba de regresión, script
+de reproducción y cifras: A [#113](https://github.com/gisce/mesures/pull/113), B [#112](https://github.com/gisce/mesures/pull/112), C [#114](https://github.com/gisce/mesures/pull/114),
+D [#115](https://github.com/gisce/mesures/pull/115) y E [#116](https://github.com/gisce/mesures/pull/116). Se pueden revisar y fusionar en cualquier orden;
 solo C y D tienen un conflicto de adyacencia entre sí (una línea de `import` y el final de `utils.py`).
 `validate/combined` no se propone: solo demuestra que las cinco conviven.
 
