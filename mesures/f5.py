@@ -2,7 +2,7 @@
 from mesures.dates import *
 from mesures.headers import F5_HEADER as COLUMNS
 from mesures.parsers.dummy_data import DummyCurve
-from mesures.utils import check_line_terminator_param, to_csv_compat
+from mesures.utils import _TimestampWindows, check_line_terminator_param, to_csv_compat
 from zipfile import ZipFile
 import os
 import pandas as pd
@@ -168,18 +168,20 @@ class F5(object):
 
         existing_files = os.listdir('/tmp')
         if existing_files:
+            version_prefix = self.zip_filename.split('.')[0]
             zip_versions = [f.split('.')[1]
-                            for f in existing_files if self.zip_filename.split('.')[0] in f and '.zip' in f]
+                            for f in existing_files if version_prefix in f and '.zip' in f]
             if zip_versions:
                 zip_versions = [int(x) for x in zip_versions if x.isdigit()]
                 self.zip_version = max(zip_versions) + 1
 
         zipped_file = ZipFile(os.path.join('/tmp', self.zip_filename), 'w')
+        windows = _TimestampWindows(self.file, daymin, daymax)
         while daymin <= daymax:
             di = daymin
             df = (datetime.strptime(daymin, DATETIME_HOUR_MASK) + timedelta(days=1)).strftime(DATETIME_HOUR_MASK)
             self.measures_date = di
-            dataf = self.file[(self.file['timestamp'] >= di) & (self.file['timestamp'] < df)].copy()
+            dataf = windows.slice(di, df)
             file_path = os.path.join('/tmp', self.filename)
             kwargs = {'sep': ';',
                       'header': False,

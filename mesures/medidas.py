@@ -171,14 +171,28 @@ class MEDIDAS(object):
 
         df = df.sort_values(['cil', 'timestamp', 'season'])
 
-        for idx, row in df.iterrows():
-            ai_m = row.get('ai', 0.0)
-            ae_m = row.get('ae', 0.0)
-            balance = ae_m - ai_m
-            df.at[idx, 'ae'] = balance
-            # REE file does not admit negative balance
+        ai, ae = df['ai'], df['ae']
+        # Keep pandas' scalar assignment path for unusual input types and
+        # subtraction outside the signed 64-bit range.
+        int64_min = -(1 << 63)
+        int64_max = (1 << 63) - 1
+        if (len(df) and str(ai.dtype) == 'int64' and str(ae.dtype) == 'int64'
+                and isinstance(df['timestamp'].iloc[0], str)
+                and int(ae.min()) - int(ai.max()) >= int64_min
+                and int(ae.max()) - int(ai.min()) <= int64_max):
+            balance = ae - ai
             if self.file_type == 'medidas_ree':
-                df.at[idx, 'ae'] = max(0, balance)
+                balance = balance.clip(lower=0)
+            df['ae'] = balance
+        else:
+            for idx, row in df.iterrows():
+                ai_m = row.get('ai', 0.0)
+                ae_m = row.get('ae', 0.0)
+                balance = ae_m - ai_m
+                df.at[idx, 'ae'] = balance
+                # REE file does not admit negative balance
+                if self.file_type == 'medidas_ree':
+                    df.at[idx, 'ae'] = max(0, balance)
 
         for key in ['power_factor', 'power_factor_type']:
             if key not in df:
@@ -186,6 +200,18 @@ class MEDIDAS(object):
             df[key] = df[key].astype('str')
 
         return df
+
+    def _group_index(self, column):
+        keys = self.file[column].unique()
+        # Keep the original equality masks for missing or unusual labels.
+        if len(keys) > 1 and all(type(key) is str for key in keys):
+            return keys, self.file.groupby(column, sort=False).indices
+        return keys, None
+
+    def _group_frame(self, column, key, groups):
+        if groups is None:
+            return self.file[self.file[column] == key].copy()
+        return self.file.iloc[groups[key]].copy()
 
     def writer(self):
         """
@@ -209,9 +235,9 @@ class MEDIDAS(object):
         if self.file_type == 'medidas_cnmc':
             if self.by_upr:
                 zipped_file = ZipFile(os.path.join('/tmp', self.zip_filename), 'w')
-                uprs = list(self.file['uprs'].unique())
+                uprs, groups = self._group_index('uprs')
                 for upr in uprs:
-                    df = self.file[self.file['uprs'] == upr].copy()
+                    df = self._group_frame('uprs', upr, groups)
                     file_path = os.path.join('/tmp', self.cnmc_filename_by_upr(upr))
                     to_csv_compat(df, file_path, **kwargs)
                     zipped_file.write(file_path, arcname=os.path.basename(file_path))
@@ -220,9 +246,9 @@ class MEDIDAS(object):
             elif self.by_cil:
                 first_cil = self.cil
                 zipped_file = ZipFile(os.path.join('/tmp', self.zip_filename), 'w')
-                cils = list(self.file['cil'].unique())
+                cils, groups = self._group_index('cil')
                 for cil in cils:
-                    df = self.file[self.file['cil'] == cil].copy()
+                    df = self._group_frame('cil', cil, groups)
                     self.cil = cil
                     file_path = os.path.join('/tmp', self.cnmc_filename)
                     to_csv_compat(df, file_path, **kwargs)
@@ -240,9 +266,9 @@ class MEDIDAS(object):
         else:
             if self.by_upr:
                 zipped_file = ZipFile(os.path.join('/tmp', self.zip_filename), 'w')
-                uprs = list(self.file['uprs'].unique())
+                uprs, groups = self._group_index('uprs')
                 for upr in uprs:
-                    df = self.file[self.file['uprs'] == upr].copy()
+                    df = self._group_frame('uprs', upr, groups)
                     file_path = os.path.join('/tmp', self.filename_by_upr(upr))
                     to_csv_compat(df, file_path, **kwargs)
                     zipped_file.write(file_path, arcname=os.path.basename(file_path))
@@ -251,10 +277,10 @@ class MEDIDAS(object):
             elif self.by_cil:
                 zipped_file = ZipFile(os.path.join('/tmp', self.zip_filename), 'w')
                 first_cil = self.cil
-                cils = list(self.file['cil'].unique())
+                cils, groups = self._group_index('cil')
                 for cil in cils:
                     self.cil = cil
-                    df = self.file[self.file['cil'] == cil].copy()
+                    df = self._group_frame('cil', cil, groups)
                     file_path = os.path.join('/tmp', self.filename)
                     to_csv_compat(df, file_path, **kwargs)
                     zipped_file.write(file_path, arcname=os.path.basename(file_path))
